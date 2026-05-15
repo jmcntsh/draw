@@ -1,4 +1,5 @@
 draw
+drawing.txt
 drawings/
 *.mov
 *.draw.json
