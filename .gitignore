@@ -1,0 +1,5 @@
+draw
+drawings/
+*.mov
+*.draw.json
+*.ansi.txt
